@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gone Diving</title><link rel="icon" href="icon.png">
+<meta name="description" content="Gone Diving. Every storm leaves something to bring back up. For Android and the browser.">
+<style>
+:root{--ink:#eef2ea;--accent:#f2c230;--warm:#e07a5f;--card:#1f3532;--line:rgba(238,242,234,.18);--btn-ink:#1b1608}
+*{box-sizing:border-box}html{background:#13211f}
+body{margin:0;min-height:100vh;background:linear-gradient(#3b4a4d 0%,#2e4a45 30%,#1d3331 62%,#13211f 100%);background-color:#13211f;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:18px 20px 60px}
+.back{font-size:14px;opacity:.85}.back a{color:inherit;text-decoration:none}.back a:hover{text-decoration:underline}
+header{text-align:center;margin-top:8px;color:#eef2ea}.back{color:#eef2ea}
+.icon{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:block;margin:6px auto 0}
+@font-face{font-family:"GameTitle";src:url(title.woff2) format("woff2");font-display:swap}
+h1{font-family:"GameTitle",Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,62px);letter-spacing:2px;margin:12px 0 0;color:#f6f1e2;line-height:1.1;letter-spacing:1px;text-shadow:0 3px 0 #0d1716}
+.tag{letter-spacing:4px;text-transform:uppercase;font-size:12px;opacity:.85;margin:6px 0 4px}
+.hook{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--accent);margin:6px 0 0}
+.lead{font-size:18px;max-width:660px;margin:14px auto 22px;text-wrap:balance}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+a.btn{display:inline-block;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:1px solid rgba(0,0,0,.2)}
+a.primary{background:var(--accent);color:var(--btn-ink)}a.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+a.btn:focus-visible,.shots a:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.note{font-size:13px;opacity:.85;text-align:center}.note a{color:inherit}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 8px}
+.shots img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:1px;color:var(--accent);font-size:24px;margin:34px 0 10px;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{color:var(--warm)}ol,ul{padding-left:20px;margin:6px 0}a{color:var(--warm)}
+footer{margin-top:44px;font-size:13px;opacity:.8;text-align:center}footer a{color:inherit}
+@media (max-width:560px){.shots{grid-template-columns:1fr}.cta a.btn{width:100%;text-align:center}}
+</style></head><body><main>
+<div class="back"><a href="https://bclark10121-cloud.github.io/">&larr; The Game Shelf</a></div>
+<header><img class="icon" src="icon.png" alt=""><h1>Gone Diving</h1><div class="tag">Every storm leaves something to bring back up</div>
+<p class="lead">Last night's storm sank the harbor master's dinghy. Lower your brass diving bell from the red work boat, swim out on a small tank and clip a yellow lift bag to the dinghy on the sand. Fill the bag and the dinghy lifts off. The air swells as it rises, so tap Vent to keep it gentle. Bring it up slowly for three stars. Rush it and it splashes through the surface, safe and sound, with fewer stars.</p>
+<div class="cta"><a class="btn primary" href="play/">Play in your browser</a><a class="btn ghost" href="downloads/GoneDiving-v0.1.0.apk">Download for Android (APK)</a></div>
+<p class="note">Version 0.1.0. <a href="release-notes/v0.1.0.md">Release notes</a> &middot; <a href="https://github.com/bclark10121-cloud/gone-diving/blob/main/BACKLOG.md">Backlog</a></p></header>
+<div class="shots"><a href="shot-1.jpg"><img src="shot-1.jpg" alt="Two yellow lift bags float the harbor master&#x27;s dinghy up off the bottom while the diver swims beside it. The rise gauge reads Good." width="960" height="540"></a><a href="shot-2.jpg"><img src="shot-2.jpg" alt="The brass helmet diver holds the bell&#x27;s air hose to a yellow bag on the sunk dinghy and fills it." width="960" height="540"></a><a href="shot-3.jpg"><img src="shot-3.jpg" alt="The dinghy rises the last meter under one full yellow bag, close below the red work boat." width="960" height="540"></a></div>
+<h2>What kind of game is this?</h2>
+<div class="grid"><div class="card"><b>The storm sets the work.</b> Each night's weather sinks something in a cold northern harbor. This first release has one job: the harbor master's dinghy.</div><div class="card"><b>Calm all the way down.</b> No sharks and no way to fail. The bell always has air and your tank refills inside it.</div><div class="card"><b>Real lift, made gentle.</b> Air in a lift bag swells as it rises, so a load speeds up near the top. Vent a little to keep it slow.</div><div class="card"><b>One job, one dive.</b> A job takes a few minutes, so it fits a short break.</div></div>
+<h2>Things to do</h2>
+<ul><li>Hold to lower the brass diving bell from the work boat.</li><li>Swim out on a small tank. When it runs low your diver swims back to the bell for air.</li><li>Clip a yellow lift bag to the dinghy's bow ring, middle seat or stern ring.</li><li>Hold to fill the bag from the bell and watch the dinghy lift off the sand.</li><li>Tap Vent to keep the rise in the green band.</li><li>Earn up to three stars. A fast rise splashes up and still counts.</li><li>Your records save on your device, in five save slots.</li></ul>
+<h2>Controls</h2>
+<div class="grid"><div class="card"><b>Keyboard</b><br>WASD or the arrow keys swim. Space clips a bag. Hold Space to fill it. F vents. Hold Q to lower the bell and E to raise it. B swims back to the bell. Esc opens the Menu.</div><div class="card"><b>Xbox controller</b><br>The left stick swims. A clips a bag. Hold A to fill it. X vents. Hold LT to lower the bell and RT to raise it. B swims back to the bell. View or Menu opens the Menu. In menus A chooses and B goes back.</div><div class="card"><b>Touch</b><br>Drag on the left half to swim. Tap Bag to clip a bag and hold it to fill. Tap Vent to let air out. Hold the Bell button to lower the bell and hold it again to raise it. Turn your phone sideways for the widest view.</div></div>
+<h2>Play with an Xbox controller</h2>
+<p>Any Xbox Wireless Controller with Bluetooth works. That is every Series X|S controller and the Xbox One controllers made since 2016. If the plastic around the Xbox button matches the face of the controller, it has Bluetooth. Other controllers that your phone or browser sees as a standard gamepad use the same buttons.</p>
+<div class="grid"><div class="card"><b>On Android</b><ol><li>Hold the Xbox button to turn the controller on.</li><li>Hold the small Pair button on top for 3 seconds, until the Xbox button flashes fast.</li><li>On your phone, open Settings, then Connected devices, then Pair new device.</li><li>Tap Xbox Wireless Controller. The Xbox button stays lit when it is connected.</li><li>Open Gone Diving. The touch buttons hide as soon as you use the controller.</li></ol></div><div class="card"><b>In your browser</b><ol><li>Connect the controller to your computer with a USB cable or Bluetooth.</li><li>Open Play in your browser. Chrome, Edge, Firefox and Safari all work.</li><li>Press any button once after the game loads, so the browser sees the controller.</li></ol></div><div class="card"><b>Menus</b><br>The D-pad or left stick moves between buttons. A chooses and B goes back. You can play the whole game with only the controller.</div></div>
+<h2>Install on Android</h2>
+<ol><li>Tap Download for Android on this page.</li><li>Open the file. Allow installs from your browser if your phone asks.</li><li>Tap Install, then Open.</li></ol>
+<p class="note">Android may show a Play Protect notice for apps from outside the Play Store. Version 0.1.0 installs over the last version and keeps your saves.</p>
+<h2>Feedback wanted</h2>
+<ul><li>How swimming and the lift feel.</li><li>Whether the rise feels too fast or too slow.</li><li>Anything that looks wrong, with a screenshot.</li><li>Your phone or browser.</li></ul>
+<footer>Gone Diving. Early test build, so expect rough edges. Music: "Autumn Day" and "Floating Cities" by Kevin MacLeod (incompetech.com), licensed CC BY 4.0, found through Patch.gg. Title font Saira Stencil One (SIL Open Font License). <a href="https://github.com/bclark10121-cloud/gone-diving/blob/main/CREDITS.md">Credits</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="https://bclark10121-cloud.github.io/">More games on The Game Shelf</a></footer>
+</main><script src="/plays.js" defer></script></body></html>
