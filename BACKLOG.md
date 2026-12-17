@@ -1,16 +1,18 @@
 # Gone Diving (N8): backlog
 
-Updated 2026-12-16 with 0.1.0. BC decides the order.
+Updated 2026-12-17 with 0.2.0. BC decides the order.
 
 The restaurant and quarry versions of this file are kept as `BACKLOG_v2.md`. Numbers carry over: an idea that still fits keeps its B number. New ideas start at B55. Sizes: S fits inside a small release, M is a release of its own, L is two or more releases.
 
 ## Done
 
+- 0.2.0 The board, released 2026-12-17. The day loop closes: the morning board in the shed, three jobs, a skippable sail, pay and a tip for stars, the evening card, Sleep and the next morning. Going down (BC's pick): the harbor floor drops in three ledges down a fjord wall, the dinghy at about 8 m, the crate at about 18 m and the outboard at about 30 m. A faster easing winch, riding the bell up beside a rising load and a depth ruler. Save version 2. Fixed before release: old mid-rise saves out of hose reach, the touch Bell button lowering again, a safer trip home past 12 m, the ruler's text size, the gauge beside the ruler in portrait, units that stay with their numbers, the hand over card's buttons and two-finger touch.
 - 0.1.0 The first lift, released 2026-12-16. One dive in the harbor moorings: lower the bell, swim out on a small tank, clip, fill and vent a yellow bag and float the harbor master's dinghy up. Stars, the splash, the result card, hints, ten achievements (three earnable), BC's look and sound picks and the diving bell icon. Fixed before release: the roof soft lock, the bell skip, the splash thanks line and the save at the end of the lift.
 
 ## Now
 
-- Next: 0.2 The board. The shed screen, the board, three jobs, pay, the evening, Sleep and the next morning, so the day loop closes. Waits on BC's go and how the first lift feels.
+- Next: 0.3 Tipping and mud. The crab pots, the rowboat and the day sailer on the ledges, loads that tip over and loads stuck in the mud. Waits on BC's go and how the board and the deep ledges feel.
+- Before 0.4: BC picks what the longer cables open below the outer ledge.
 - Brief v3 approved by BC on 2026-12-16. The dog's name is left for later. It is needed before 0.7.
 - Look and sound decision page, live 2026-12-16: https://bclark10121-cloud.github.io/bc-decisions/2026-12-16-n8-look-and-sound/. Sixteen questions from the icon to the next area. BC picked the same evening. Picks in `PLAN.md`, "BC's choices".
 - The first area is releases 0.1 to 0.9 in `PLAN.md`: the first lift, the board, tipping and mud, the gear shop, the camera, storm nights, the harbor folk, the look and the hook.
@@ -124,3 +126,6 @@ These belonged to the restaurant or the quarry: B1, B2, B4, B6, B10 to B15, B18,
 - 2026-12-16, evening: asked one fixed diver or a pick of three looks: "Three looks". Read as the three divers on the look page. They arrive in 0.8 The look.
 - 2026-12-16, evening: asked one job a day or as many as you like before the next storm: "One job a day". The free dive for photos stays.
 - 2026-12-16, evening: asked to approve the brief and leave the dog's name for later: "Yes, approve". Brief v3 approved.
+- 2026-12-16, evening: "Start 0.1". 0.1.0 The first lift shipped the same evening.
+- 2026-12-17: "Start 0.2".
+- 2026-12-17: "I want the game to be deep  and continue to go down instead of shallow and left/right gameplay". Asked when and what shape: "Now, in 0.2" and "Fjord wall". The first area turns into ledges down the harbor's fjord wall. Going down is the progress.
