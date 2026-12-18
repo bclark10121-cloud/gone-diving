@@ -1,18 +1,20 @@
 # Gone Diving (N8): backlog
 
-Updated 2026-12-17 with 0.2.0. BC decides the order.
+Updated 2026-12-17 with 0.3.0. BC decides the order.
 
 The restaurant and quarry versions of this file are kept as `BACKLOG_v2.md`. Numbers carry over: an idea that still fits keeps its B number. New ideas start at B55. Sizes: S fits inside a small release, M is a release of its own, L is two or more releases.
 
 ## Done
 
+- 0.3.0 Tipping and mud, released 2026-12-17. Three new jobs, one on each ledge: the harbor master's rowboat in the mud on the moorings shelf, the crab fisher's string of five pots on the channel ledge and the sailing family's day sailer on the outer ledge. Mud that holds and lets go with a jump, loads that tip by where the bags sit, a keel that helps boats level, crabs that swim off unharmed from a tipped pot and finds that drift down from a tipped boat. One bag per pot, two pots rising at once and the crew sending each bag back down the cable. Silt puffs, three hints, card notes, records for the new jobs and three more achievements (six of ten). Save version 3.
 - 0.2.0 The board, released 2026-12-17. The day loop closes: the morning board in the shed, three jobs, a skippable sail, pay and a tip for stars, the evening card, Sleep and the next morning. Going down (BC's pick): the harbor floor drops in three ledges down a fjord wall, the dinghy at about 8 m, the crate at about 18 m and the outboard at about 30 m. A faster easing winch, riding the bell up beside a rising load and a depth ruler. Save version 2. Fixed before release: old mid-rise saves out of hose reach, the touch Bell button lowering again, a safer trip home past 12 m, the ruler's text size, the gauge beside the ruler in portrait, units that stay with their numbers, the hand over card's buttons and two-finger touch.
 - 0.1.0 The first lift, released 2026-12-16. One dive in the harbor moorings: lower the bell, swim out on a small tank, clip, fill and vent a yellow bag and float the harbor master's dinghy up. Stars, the splash, the result card, hints, ten achievements (three earnable), BC's look and sound picks and the diving bell icon. Fixed before release: the roof soft lock, the bell skip, the splash thanks line and the save at the end of the lift.
 
 ## Now
 
-- Next: 0.3 Tipping and mud. The crab pots, the rowboat and the day sailer on the ledges, loads that tip over and loads stuck in the mud. Waits on BC's go and how the board and the deep ledges feel.
-- Before 0.4: BC picks what the longer cables open below the outer ledge.
+- Next: 0.4 The gear shop. A shop at the shed with bag sizes, the dive light, longer cables and the sonar. Waits on BC's go and his pick below.
+- Before 0.4: BC picks what the longer cables open below the outer ledge at 30 m.
+- B68. Low corners on the floor (S). A tilted load's low corner can dip into the floor line while it still rests there. The lift should rest a tilted load on its lowest corner. Found in the 0.3.0 review.
 - Brief v3 approved by BC on 2026-12-16. The dog's name is left for later. It is needed before 0.7.
 - Look and sound decision page, live 2026-12-16: https://bclark10121-cloud.github.io/bc-decisions/2026-12-16-n8-look-and-sound/. Sixteen questions from the icon to the next area. BC picked the same evening. Picks in `PLAN.md`, "BC's choices".
 - The first area is releases 0.1 to 0.9 in `PLAN.md`: the first lift, the board, tipping and mud, the gear shop, the camera, storm nights, the harbor folk, the look and the hook.
