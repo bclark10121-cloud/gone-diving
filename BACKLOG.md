@@ -21,7 +21,7 @@ The restaurant and quarry versions of this file are kept as `BACKLOG_v2.md`. Num
 
 ## Asked for by BC, not built yet
 
-- A calm dive game like Dave the Diver (2026-11-16): no harpoon fights and no sharks after you. In the plan.
+- A calm take on the dive and serve genre (2026-11-16): no harpoon fights and no sharks after you. In the plan.
 - No restaurant (2026-12-16). Play stays in the ocean. In the plan.
 - The outer sound as the area after the first harbor (2026-12-16, look page pick): deeper water past the harbor mouth, tides that pull your bags and one big wreck over several dives (B58). Comes once the first area feels right (G4.13).
 
@@ -114,14 +114,14 @@ These belonged to the restaurant or the quarry: B1, B2, B4, B6, B10 to B15, B18,
 - Purchases, ads or a paid currency.
 - Login streaks or rewards lost on a missed day (G4.19).
 - Bag repairs or gear upkeep chores.
-- Any name, character, place, term or art from Dave the Diver (G4.8).
+- Any name, character, place, term or art from the game this one is modeled on (G4.8).
 
 ## Decisions from BC
 
-- 2026-11-16: N8 added, "like Dave the Diver", with a calm version: net and camera, no harpoon fights, no sharks, low air keeps the catch, slow service means smaller tips.
+- 2026-11-16: N8 added, "like [a dive and restaurant game]", with a calm version: net and camera, no harpoon fights, no sharks, low air keeps the catch, slow service means smaller tips.
 - 2026-12-16, 5:30 PM: "Lets work on N8, come up with ideas and backlog for this game". Five design agents wrote the research. Plan v1 with Fogbell Cove and a ferry diner.
 - 2026-12-16: "review the existing ideas ... and see how you can approve it", read as improve. Plan v2 with a quarry and a fish fry window.
-- 2026-12-16: "I dont like the restaurant part of dave the diver. need something else or maybe just stay in the ocean for gameplay". The restaurant half is out. Options C1 to C3 offered.
+- 2026-12-16: "I dont like the restaurant part of [that game]. need something else or maybe just stay in the ocean for gameplay". The restaurant half is out. Options C1 to C3 offered.
 - 2026-12-16, evening: "C1 Storm salvage". Plan v3, brief v3 and this backlog written. Pillars reworded (G4.2), to go into the game's `CLAUDE.md` with BC's yes.
 - 2026-12-16, evening: "N8 look and sound picks: APK icon: The diving bell. The diver: Brass helmet. The place: Cold northern harbor (now). Start screen scene: Lowering the bell. Menu and page colors: Slate green and bag yellow. Title font: Saira Stencil One. Art direction: Clean toy render (now). Game Shelf card picture: Mid-lift. Start screen music: Autumn Day. Gameplay music: Floating Cities. Sound effects style: Brass and bubbles. Calm level (G4.1): Splash, fewer stars (now). Phone controls: Drag to swim, buttons (now). Tagline: Every storm leaves something to bring back up.. Game name: Gone Diving. After the first harbor: The outer sound."
 - 2026-12-16, evening: asked if the brass helmet diver should breathe from a hose to the bell or keep the small tank: "Keep the tank". The plan's 40 second swim stays.
