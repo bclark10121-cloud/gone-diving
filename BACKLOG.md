@@ -1,19 +1,20 @@
 # Gone Diving (N8): backlog
 
-Updated 2026-12-17 with 0.3.0. BC decides the order.
+Updated 2026-12-24. The live version is 0.4.0. BC decides the order.
 
 The restaurant and quarry versions of this file are kept as `BACKLOG_v2.md`. Numbers carry over: an idea that still fits keeps its B number. New ideas start at B55. Sizes: S fits inside a small release, M is a release of its own, L is two or more releases.
 
 ## Done
 
+- 0.4.0 The gear shop, released 2026-12-24. Pay buys gear at the shed: a medium bag, a second one, a dive light, a cable to 45 m and a big bag. Change bag picks the size the next clip uses. The wall below the outer ledge goes on down with no floor, into the dark. A seventh job hangs there: the sailing family's tender, caught by its rope at about 45 m. Loads scrape and puff grit when they rub the wall. Three hints, new card notes and records. Save version 4. Fixed before release: Act at the bow ring unhooks a slack rope even with a spare bag in hand, card notes that match the lift, no control shared with Change bag, hints that show at the right moment and the Owned tick in its place.
 - 0.3.0 Tipping and mud, released 2026-12-17. Three new jobs, one on each ledge: the harbor master's rowboat in the mud on the moorings shelf, the crab fisher's string of five pots on the channel ledge and the sailing family's day sailer on the outer ledge. Mud that holds and lets go with a jump, loads that tip by where the bags sit, a keel that helps boats level, crabs that swim off unharmed from a tipped pot and finds that drift down from a tipped boat. One bag per pot, two pots rising at once and the crew sending each bag back down the cable. Silt puffs, three hints, card notes, records for the new jobs and three more achievements (six of ten). Save version 3.
 - 0.2.0 The board, released 2026-12-17. The day loop closes: the morning board in the shed, three jobs, a skippable sail, pay and a tip for stars, the evening card, Sleep and the next morning. Going down (BC's pick): the harbor floor drops in three ledges down a fjord wall, the dinghy at about 8 m, the crate at about 18 m and the outboard at about 30 m. A faster easing winch, riding the bell up beside a rising load and a depth ruler. Save version 2. Fixed before release: old mid-rise saves out of hose reach, the touch Bell button lowering again, a safer trip home past 12 m, the ruler's text size, the gauge beside the ruler in portrait, units that stay with their numbers, the hand over card's buttons and two-finger touch.
 - 0.1.0 The first lift, released 2026-12-16. One dive in the harbor moorings: lower the bell, swim out on a small tank, clip, fill and vent a yellow bag and float the harbor master's dinghy up. Stars, the splash, the result card, hints, ten achievements (three earnable), BC's look and sound picks and the diving bell icon. Fixed before release: the roof soft lock, the bell skip, the splash thanks line and the save at the end of the lift.
 
 ## Now
 
-- Next: 0.4 The gear shop. A shop at the shed with bag sizes, the dive light, longer cables and the sonar. Waits on BC's go and his pick below.
-- Before 0.4: BC picks what the longer cables open below the outer ledge at 30 m.
+- Next: 0.4.1 The deep wall. The sonar shows each job's shape and depth on the board and on the sail out. A second cable step reaches 60 m, with a second big bag. The crab fisher's boat is wedged nose first under an overhang at about 60 m: tip it out with bags on its outer end, then lift it.
+- Below the outer ledge, BC's picks (2026-12-18): "Gone Diving below 30 m picks: What lies below the outer ledge?: Snagged on the wall. How deep do the two cable steps go?: 45 m and 60 m." The wall keeps dropping with no floor in sight. Loads that slid off the ledges hang caught in cracks and under overhangs. Free the snag, then lift clear of the rock. The tender hanging by its rope at about 45 m came in 0.4.0. The crab fisher's boat wedged under an overhang at about 60 m comes in 0.4.1. Decision page: https://bclark10121-cloud.github.io/bc-decisions/2026-12-18-n8-below-the-outer-ledge/. Sketches in `art_src/nb/deep_*.png`.
 - B68. Low corners on the floor (S). A tilted load's low corner can dip into the floor line while it still rests there. The lift should rest a tilted load on its lowest corner. Found in the 0.3.0 review.
 - Brief v3 approved by BC on 2026-12-16. The dog's name is left for later. It is needed before 0.7.
 - Look and sound decision page, live 2026-12-16: https://bclark10121-cloud.github.io/bc-decisions/2026-12-16-n8-look-and-sound/. Sixteen questions from the icon to the next area. BC picked the same evening. Picks in `PLAN.md`, "BC's choices".
